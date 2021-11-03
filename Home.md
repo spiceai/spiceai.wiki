@@ -1,3 +1,3 @@
 # Technical Documentation
 
-* [Training Process](../Training-Process)
+* [Training Process](./Training-Process)
